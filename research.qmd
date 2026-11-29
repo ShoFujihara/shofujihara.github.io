@@ -176,7 +176,7 @@ Rを用いた連関モデルの分析方法を解説。サポートページで�
 
 ## Links
 
-- [Google Scholar](https://scholar.google.co.jp/citations?user=G8ZmzesAAAAJ)
+- [Google Scholar](https://scholar.google.com/citations?user=G8ZmzesAAAAJ)
 - [researchmap](https://researchmap.jp/shofujihara)
 - [ORCID](https://orcid.org/0000-0002-7007-1934)
 - [KAKEN](https://nrid.nii.ac.jp/ja/nrid/1000060609676/)

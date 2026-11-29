@@ -14,7 +14,7 @@ about:
       href: https://github.com/ShoFujihara
     - icon: google
       text: Google Scholar
-      href: https://scholar.google.co.jp/citations?user=G8ZmzesAAAAJ
+      href: https://scholar.google.com/citations?user=G8ZmzesAAAAJ
     - text: ORCID
       href: https://orcid.org/0000-0002-7007-1934
     - text: researchmap
