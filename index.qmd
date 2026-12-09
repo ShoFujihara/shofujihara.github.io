@@ -9,6 +9,9 @@ about:
     - icon: envelope
       text: Email
       href: mailto:sho.fujihara@iss.u-tokyo.ac.jp
+    - icon: file-earmark-pdf
+      text: CV (PDF)
+      href: Fujihara_CV.pdf
     - icon: github
       text: GitHub
       href: https://github.com/ShoFujihara
