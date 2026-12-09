@@ -2,6 +2,8 @@
 title: "Curriculum Vitae"
 ---
 
+[Curriculum Vitae (PDF, as of December 9, 2026)](Fujihara_CV.pdf)
+
 ## Education
 
 | Year | Degree | Institution |
@@ -76,9 +78,9 @@ title: "Curriculum Vitae"
 
 ### Referee
 
-**International Journals (24 journals, 41 manuscripts)**
+**International Journals (25 journals, 42 manuscripts)**
 
-American Journal of Sociology (1), American Sociological Review (2), Asia Pacific Journal of Education (1), Demographic Research (1), European Journal of Population (1), European Sociological Review (1), Frontiers in Sociology (3), Higher Education (1), International Journal of Comparative Sociology (1), International Journal of Japanese Sociology (2), Journal of Epidemiology (3), Journal of International Migration and Integration (1), Journal of Marriage and Family (3), Journal of Medical Internet Research (2), Research and Practice in Technology Enhanced Learning (1), Research in Social Stratification and Mobility (3), SAGE Open (1), Scientific Reports (2), Social Forces (2), Social Science & Medicine (2), Social Science Japan Journal (1), Social Science Research (2), Socio-Economic Planning Sciences (1), Sociology of Education (3)
+American Journal of Sociology (1), American Sociological Review (2), Asia Pacific Journal of Education (1), Demographic Research (1), European Journal of Population (1), European Sociological Review (1), Frontiers in Sociology (3), Higher Education (1), International Journal of Comparative Sociology (1), International Journal of Japanese Sociology (2), Journal of Epidemiology (3), Journal of International Migration and Integration (1), Journal of Marriage and Family (3), Journal of Medical Internet Research (2), Research and Practice in Technology Enhanced Learning (1), Research in Social Stratification and Mobility (3), SAGE Open (1), Scientific Reports (2), Social Forces (2), Social Science & Medicine (2), Social Science Japan Journal (1), Social Science Research (2), Socio-Economic Planning Sciences (1), Sociology of Education (3), Socius (1)
 
 **Japanese Journals (6)**
 
