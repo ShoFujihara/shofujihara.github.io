@@ -76,9 +76,9 @@ title: "Curriculum Vitae"
 
 ### Referee
 
-**International Journals (24)**
+**International Journals (24 journals, 41 manuscripts)**
 
-American Journal of Sociology, American Sociological Review, Asia Pacific Journal of Education, Demographic Research, European Journal of Population, European Sociological Review, Frontiers in Sociology, Higher Education, International Journal of Comparative Sociology, International Journal of Japanese Sociology, Journal of Epidemiology, Journal of International Migration and Integration, Journal of Marriage and Family, Journal of Medical Internet Research, Research and Practice in Technology Enhanced Learning, Research in Social Stratification and Mobility, SAGE Open, Scientific Reports, Social Forces, Social Science & Medicine, Social Science Japan Journal, Social Science Research, Socio-Economic Planning Sciences, Sociology of Education
+American Journal of Sociology (1), American Sociological Review (2), Asia Pacific Journal of Education (1), Demographic Research (1), European Journal of Population (1), European Sociological Review (1), Frontiers in Sociology (3), Higher Education (1), International Journal of Comparative Sociology (1), International Journal of Japanese Sociology (2), Journal of Epidemiology (3), Journal of International Migration and Integration (1), Journal of Marriage and Family (3), Journal of Medical Internet Research (2), Research and Practice in Technology Enhanced Learning (1), Research in Social Stratification and Mobility (3), SAGE Open (1), Scientific Reports (2), Social Forces (2), Social Science & Medicine (2), Social Science Japan Journal (1), Social Science Research (2), Socio-Economic Planning Sciences (1), Sociology of Education (3)
 
 **Japanese Journals (6)**
 
@@ -116,10 +116,10 @@ American Journal of Sociology, American Sociological Review, Asia Pacific Journa
 | **2023–2029** | 特別推進研究 | 格差・不平等と社会的分断の実態把握とその解決のため大規模調査による社会科学的研究 | [23H05402](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-23H05402/) |
 | 2022 | 基盤研究(A) | 若年層の地位達成とライフスタイルに関するパネル調査データの収集と因果分析 | [22H00069](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-22H00069/) |
 | 2021–2022 | 挑戦的研究（開拓） | オンラインパネルモニタ構築による社会科学的研究 | [21K18131](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-21K18131/) |
-| 2019–2021 | 基盤研究(B) | 中学時からの親子パネル調査を活用した格差・不平等に関する領域横断的研究 | [19H01637](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-19H01637/) |
+| 2019–2022 | 基盤研究(B) | 中学時からの親子パネル調査を活用した格差・不平等に関する領域横断的研究 | [19H01637](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-19H01637/) |
 | 2018–2020 | 挑戦的研究（萌芽） | 公的統計データを用いた領域横断的格差研究の実施と教育 | [18K18594](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-18K18594/) |
 | 2017 | 野村財団研究助成 | 母子世帯の中学生の実態把握と政策的支援のためのパネル調査 | — |
-| 2016–2018 | 挑戦的萌芽研究 | 高校生の決定進路に関する追跡調査とパネルデータの構築 | [16K13545](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-16K13545/) |
+| 2016–2017 | 挑戦的萌芽研究 | 高校生の決定進路に関する追跡調査とパネルデータの構築 | [16K13545](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-16K13545/) |
 | 2015–2018 | 若手研究A | 中学から高校への移行に注目した教育格差生成メカニズムの解明 | [15H05397](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-15H05397/) |
 | 2015 | 日本経済研究センター研究奨励金 | 母子世帯の中学生の実態把握と政策的支援のための実証研究 | — |
 | 2012–2014 | 若手研究B | 高校生と母親の意識からみた教育機会の社会経済的格差生成メカニズムの解明 | [24730417](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-24730417/) |

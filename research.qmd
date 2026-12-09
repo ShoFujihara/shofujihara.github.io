@@ -62,7 +62,7 @@ Rを用いた連関モデルの分析方法を解説。サポートページで�
 
 7. Fujihara, Sho and Fumiya Uchikoshi. 2019. "Declining Association with Persistent Gender Asymmetric Structure: Patterns and Trends in Educational Assortative Marriage in Japan, 1950–1979." *Research in Social Stratification and Mobility* 60:66-77. [DOI: 10.1016/j.rssm.2018.12.001](https://doi.org/10.1016/j.rssm.2018.12.001) <span class="__dimensions_badge_embed__" data-doi="10.1016/j.rssm.2018.12.001" data-style="small_circle"></span>
 
-8. Tabuchi, Takahiro, Sho Fujihara, Tomohiro Shinozaki, and Hirotaka Fukuhara. 2018. "Determinants of High-School Dropout: A Longitudinal Study in a Deprived Area of Japan." *Journal of Epidemiology* 28(11):458-464. [DOI: 10.2188/jea.JE20170163](https://doi.org/10.2188/jea.JE20170163) <span class="__dimensions_badge_embed__" data-doi="10.2188/jea.JE20170163" data-style="small_circle"></span>
+8. Tabuchi, Takahiro, Sho Fujihara, Tomohiro Shinozaki, and Hiroyuki Fukuhara. 2018. "Determinants of High-School Dropout: A Longitudinal Study in a Deprived Area of Japan." *Journal of Epidemiology* 28(11):458-464. [DOI: 10.2188/jea.JE20170163](https://doi.org/10.2188/jea.JE20170163) <span class="__dimensions_badge_embed__" data-doi="10.2188/jea.JE20170163" data-style="small_circle"></span>
 
 9. Fujihara, Sho, Toru Kikkawa, and Carmi Schooler. 2018. "Work Made Us What We Are: Complexity of Work, Self-directedness of Orientation, and Intellectual Flexibility of Older US and Japanese Men." *Research in Social Stratification and Mobility* 54:36-45. [DOI: 10.1016/j.rssm.2018.01.002](https://doi.org/10.1016/j.rssm.2018.01.002) <span class="__dimensions_badge_embed__" data-doi="10.1016/j.rssm.2018.01.002" data-style="small_circle"></span>
 
@@ -130,7 +130,7 @@ Rを用いた連関モデルの分析方法を解説。サポートページで�
 
 ## 解説
 
-1. 藤原翔，2026，「大学進学は高校のおかげ？」（連載「探究する教育社会学」第3回）『月刊高校教育』2026年6月号．
+1. 藤原翔，2026，「大学進学は進学校のおかげ？」（連載「探究する教育社会学」第3回）『月刊高校教育』2026年6月号．
 
 2. 藤原翔，2022，編集委員，「維持される進学の不平等」「デジタルサーベイ」担当，数理社会学会数理社会学事典刊行委員会編『数理社会学事典』丸善出版．
 
